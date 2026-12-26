@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Huy</h1>
+<h1 align="center">Hi 👋, I am Huy</h1>
 <h3 align="center">I am a Vietnamese student studying IT ! 😄</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dinhhuy194&label=Profile%20views&color=0e75b6&style=flat" alt="dinhhuy194" /> </p>
 
