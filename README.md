@@ -64,11 +64,4 @@ software testing.
 
 ------------------------------------------------------------------------
 
-```{=html}
-<p align="center">
-```
-Feel free to connect with me on
-`<a href="https://linkedin.com/in/phandinhhuy1904">`{=html}LinkedIn`</a>`{=html}.
-```{=html}
-</p>
-```
+
