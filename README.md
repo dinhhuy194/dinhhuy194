@@ -1,28 +1,5 @@
-```{=html}
-<h1 align="center">
-```
+
 Hi, I'm Phan Dinh Huy 👋
-```{=html}
-</h1>
-```
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}Final-year Information Technology Student \| Aspiring
-Business Analyst`</strong>`{=html}`<br>`{=html} Interested in ERP
-Implementation, Business Analysis, and Software Quality.
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<a href="https://linkedin.com/in/phandinhhuy1904">`{=html}LinkedIn`</a>`{=html}
-•
-`<a href="mailto:phandinhhuy.1904@gmail.com">`{=html}Email`</a>`{=html}
-```{=html}
-</p>
-```
 
 ------------------------------------------------------------------------
 
