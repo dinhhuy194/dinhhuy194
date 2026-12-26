@@ -6,20 +6,6 @@
 <img align="right" alt = "coding" width="300" src="https://cdn.hashnode.com/res/hashnode/image/upload/v1622884432833/lc95hZ2ls.gif">
 <p align="left"> <a href="https://twitter.com/huyhuyhuyhuy" target="blank"><img src="https://img.shields.io/twitter/follow/huyhuyhuyhuy?logo=twitter&style=for-the-badge" alt="huyhuyhuyhuy" /></a> </p>
 
-- 🔭 I’m currently working on [NONE](None)
-
-- 🌱 I’m currently learning **Asp.net unity about game develop**
-
-- 👯 I’m looking to collaborate on [None](None)
-
-- 🤝 I’m looking for help with [coding](None)
-
-- 💬 Ask me about **love**
-
-- 📫 How to reach me **phandinhhuy.1904@gmail.com**
-
-- ⚡ Fun fact **i'm friendly and the ideal person to share with**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://dev.to/hooleeshet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="hooleeshet" height="30" width="40" /></a>
