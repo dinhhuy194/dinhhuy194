@@ -38,7 +38,7 @@ software testing.
 -   Worked on multi-warehouse inventory, delivery orders, and
     serial-number tracking.
 
-### Pickory --- AI-powered E-commerce Platform
+### E-commerce Platform
 
 -   Prepared an IEEE 830-based SRS covering 13 modules.
 -   Documented functional requirements, non-functional requirements, and
